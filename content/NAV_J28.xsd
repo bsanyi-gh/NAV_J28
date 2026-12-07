@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J28/1.72.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J28/1.74.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J28/1.72.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J28/1.74.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <element name="Doc_NAV_J28"
@@ -932,6 +932,16 @@
          <documentation>Enum értékek </documentation>
       </annotation>
       <restriction base="xs:string">
+         <enumeration value="Q6">
+            <annotation>
+               <documentation>Q6=2026.11.01</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="Q5">
+            <annotation>
+               <documentation>Q5=2026.10.22</documentation>
+            </annotation>
+         </enumeration>
          <enumeration value="Q4">
             <annotation>
                <documentation>Q4=2026.07.01</documentation>
@@ -1329,6 +1339,11 @@
          <documentation>Enum értékek </documentation>
       </annotation>
       <restriction base="xs:string">
+         <enumeration value="13019000">
+            <annotation>
+               <documentation>13019000</documentation>
+            </annotation>
+         </enumeration>
          <enumeration value="13021905">
             <annotation>
                <documentation>13021905</documentation>
@@ -1337,6 +1352,11 @@
          <enumeration value="13021970">
             <annotation>
                <documentation>13021970</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="13022010">
+            <annotation>
+               <documentation>13022010</documentation>
             </annotation>
          </enumeration>
          <enumeration value="15071010">
@@ -3519,6 +3539,26 @@
                <documentation>27150000</documentation>
             </annotation>
          </enumeration>
+         <enumeration value="28444110">
+            <annotation>
+               <documentation>28444110</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="28444190">
+            <annotation>
+               <documentation>28444190</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="28459010">
+            <annotation>
+               <documentation>28459010</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="28459090">
+            <annotation>
+               <documentation>28459090</documentation>
+            </annotation>
+         </enumeration>
          <enumeration value="29011000">
             <annotation>
                <documentation>29011000</documentation>
@@ -3609,9 +3649,19 @@
                <documentation>29029000</documentation>
             </annotation>
          </enumeration>
+         <enumeration value="29036919">
+            <annotation>
+               <documentation>29036919</documentation>
+            </annotation>
+         </enumeration>
          <enumeration value="29051100">
             <annotation>
                <documentation>29051100</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29091100">
+            <annotation>
+               <documentation>29091100</documentation>
             </annotation>
          </enumeration>
          <enumeration value="29091910">
@@ -3619,9 +3669,44 @@
                <documentation>29091910</documentation>
             </annotation>
          </enumeration>
+         <enumeration value="29147900">
+            <annotation>
+               <documentation>29147900</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29189990">
+            <annotation>
+               <documentation>29189990</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29199000">
+            <annotation>
+               <documentation>29199000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29202200">
+            <annotation>
+               <documentation>29202200</documentation>
+            </annotation>
+         </enumeration>
          <enumeration value="29211100">
             <annotation>
                <documentation>29211100</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29232000">
+            <annotation>
+               <documentation>29232000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29242970">
+            <annotation>
+               <documentation>29242970</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29309095">
+            <annotation>
+               <documentation>29309095</documentation>
             </annotation>
          </enumeration>
          <enumeration value="29321900">
@@ -3629,14 +3714,139 @@
                <documentation>29321900</documentation>
             </annotation>
          </enumeration>
+         <enumeration value="29322090">
+            <annotation>
+               <documentation>29322090</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29329900">
+            <annotation>
+               <documentation>29329900</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29335995">
+            <annotation>
+               <documentation>29335995</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29339980">
+            <annotation>
+               <documentation>29339980</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29349990">
+            <annotation>
+               <documentation>29349990</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29359090">
+            <annotation>
+               <documentation>29359090</documentation>
+            </annotation>
+         </enumeration>
          <enumeration value="29362400">
             <annotation>
                <documentation>29362400</documentation>
             </annotation>
          </enumeration>
+         <enumeration value="29362900">
+            <annotation>
+               <documentation>29362900</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29369000">
+            <annotation>
+               <documentation>29369000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29389090">
+            <annotation>
+               <documentation>29389090</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29400000">
+            <annotation>
+               <documentation>29400000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="29419000">
+            <annotation>
+               <documentation>29419000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="30021200">
+            <annotation>
+               <documentation>30021200</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="30021400">
+            <annotation>
+               <documentation>30021400</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="30021500">
+            <annotation>
+               <documentation>30021500</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="30025900">
+            <annotation>
+               <documentation>30025900</documentation>
+            </annotation>
+         </enumeration>
          <enumeration value="32019020">
             <annotation>
                <documentation>32019020</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="32030010">
+            <annotation>
+               <documentation>32030010</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="32041200">
+            <annotation>
+               <documentation>32041200</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="32041300">
+            <annotation>
+               <documentation>32041300</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="32041900">
+            <annotation>
+               <documentation>32041900</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="32049000">
+            <annotation>
+               <documentation>32049000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="32073000">
+            <annotation>
+               <documentation>32073000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="32089019">
+            <annotation>
+               <documentation>32089019</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="32099000">
+            <annotation>
+               <documentation>32099000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="32129000">
+            <annotation>
+               <documentation>32129000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="32151900">
+            <annotation>
+               <documentation>32151900</documentation>
             </annotation>
          </enumeration>
          <enumeration value="33011290">
@@ -3709,6 +3919,11 @@
                <documentation>33029090</documentation>
             </annotation>
          </enumeration>
+         <enumeration value="34023990">
+            <annotation>
+               <documentation>34023990</documentation>
+            </annotation>
+         </enumeration>
          <enumeration value="34031100">
             <annotation>
                <documentation>34031100</documentation>
@@ -3737,6 +3952,31 @@
          <enumeration value="34039900">
             <annotation>
                <documentation>34039900</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="35029070">
+            <annotation>
+               <documentation>35029070</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="35040090">
+            <annotation>
+               <documentation>35040090</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="35079090">
+            <annotation>
+               <documentation>35079090</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="38019000">
+            <annotation>
+               <documentation>38019000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="38089490">
+            <annotation>
+               <documentation>38089490</documentation>
             </annotation>
          </enumeration>
          <enumeration value="38111110">
@@ -3769,9 +4009,24 @@
                <documentation>38119000</documentation>
             </annotation>
          </enumeration>
+         <enumeration value="38140010">
+            <annotation>
+               <documentation>38140010</documentation>
+            </annotation>
+         </enumeration>
          <enumeration value="38140090">
             <annotation>
                <documentation>38140090</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="38151200">
+            <annotation>
+               <documentation>38151200</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="38159090">
+            <annotation>
+               <documentation>38159090</documentation>
             </annotation>
          </enumeration>
          <enumeration value="38170050">
@@ -3782,6 +4037,26 @@
          <enumeration value="38170080">
             <annotation>
                <documentation>38170080</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="38210000">
+            <annotation>
+               <documentation>38210000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="38221900">
+            <annotation>
+               <documentation>38221900</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="38229000">
+            <annotation>
+               <documentation>38229000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="38231990">
+            <annotation>
+               <documentation>38231990</documentation>
             </annotation>
          </enumeration>
          <enumeration value="38248400">
@@ -3872,6 +4147,41 @@
          <enumeration value="38260090">
             <annotation>
                <documentation>38260090</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="38279000">
+            <annotation>
+               <documentation>38279000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="39059100">
+            <annotation>
+               <documentation>39059100</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="39059990">
+            <annotation>
+               <documentation>39059990</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="39069090">
+            <annotation>
+               <documentation>39069090</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="39122011">
+            <annotation>
+               <documentation>39122011</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="39139000">
+            <annotation>
+               <documentation>39139000</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="39140000">
+            <annotation>
+               <documentation>39140000</documentation>
             </annotation>
          </enumeration>
          <enumeration value="85434000">
@@ -4392,6 +4702,16 @@
          <documentation>Enum értékek </documentation>
       </annotation>
       <restriction base="xs:string">
+         <enumeration value="Q6">
+            <annotation>
+               <documentation>Q6=2026.11.01</documentation>
+            </annotation>
+         </enumeration>
+         <enumeration value="Q5">
+            <annotation>
+               <documentation>Q5=2026.10.22</documentation>
+            </annotation>
+         </enumeration>
          <enumeration value="Q4">
             <annotation>
                <documentation>Q4=2026.07.01</documentation>
@@ -14112,23 +14432,6 @@
          <documentation>Termékadatok</documentation>
       </annotation>
       <sequence>
-         <element name="Chain_header" minOccurs="0">
-            <annotation>
-               <documentation>Lánc nem ismétlődő elemei (felületen előtte vagy utána jelennek meg)</documentation>
-            </annotation>
-            <complexType>
-               <sequence>
-                  <element name="FieldGroup_120170"
-                           type="tns:FieldGroup_NAV_J28_120170_Type"
-                           minOccurs="0"
-                           meta:metaType="FieldGroupMetaType">
-                     <annotation>
-                        <documentation>Egyedi lánc eleme elől</documentation>
-                     </annotation>
-                  </element>
-               </sequence>
-            </complexType>
-         </element>
          <element name="Chain_elem" minOccurs="0" maxOccurs="3168">
             <annotation>
                <documentation>Lánc ismétlődő elemei</documentation>
@@ -14397,20 +14700,6 @@
          <documentation>Mezőcsoport</documentation>
       </annotation>
       <all>
-         <element name="Field_0BXXXXB0004RA"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (ADORAKT_TERM.LAPSZAM01)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="4"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0BXXXXB004A"
                   minOccurs="1"
                   meta:metaType="FieldMetaType">
@@ -14586,20 +14875,6 @@
          <documentation>Mezőcsoport</documentation>
       </annotation>
       <all>
-         <element name="Field_0CXXXXB0004RA"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (ADORAKT_TERM.LAPSZAM02)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="4"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
-         </element>
          <element name="Field_0CXXXXB004A"
                   minOccurs="1"
                   meta:metaType="FieldMetaType">
@@ -14899,27 +15174,6 @@
                   <minLength value="1"/>
                   <maxLength value="10"/>
                   <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
-               </restriction>
-            </simpleType>
-         </element>
-      </all>
-   </complexType>
-   <complexType name="FieldGroup_NAV_J28_120170_Type">
-      <annotation>
-         <documentation>Egyedi lánc eleme elől</documentation>
-      </annotation>
-      <all>
-         <element name="Field_0DXXXXB0017RA"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám: (ADORAKT_TERM.LAPSZAM03)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="4"/>
-                  <pattern value="[0-9]+"/>
                </restriction>
             </simpleType>
          </element>

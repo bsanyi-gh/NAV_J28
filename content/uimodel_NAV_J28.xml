@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J28" info="Adóraktár adatszolgáltatása a termékkészlet változásokról" mainDocumentId="NAV_J28" major="1" minor="72" mukodesiMod="NORMAL" name="NAV_J28" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Adóraktár adatszolgáltatása a termékkészlet változásokról" webName="NAV_J28" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J28" info="Adóraktár adatszolgáltatása a termékkészlet változásokról" mainDocumentId="NAV_J28" major="1" minor="74" mukodesiMod="NORMAL" name="NAV_J28" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Adóraktár adatszolgáltatása a termékkészlet változásokról" webName="NAV_J28" webOnell="false">
     <Form id="NAV_J28" name="NAV_J28" webDefaultLength="4" webInfo="Adóraktár adatszolgáltatása a termékkészlet változásokról" webName="NAV_J28">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -2746,6 +2746,8 @@
         <InputRule irid="9" irule="[ X]"/>
         <InputRule irid="10" irule="[0-9+-]"/>
         <Matrix name="j28_adokod">
+            <Value>Q6=2026.11.01=új</Value>
+            <Value>Q5=2026.10.22=új</Value>
             <Value>Q4=2026.07.01=új</Value>
             <Value>Q3=2026.05.14=új</Value>
             <Value>Q2=2026.03.10=új</Value>
@@ -7852,516 +7854,516 @@
             </TileMenus>
         </Menu>
         <Message id="1" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
+            <CalcId>148</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Adószám és adóazonosító jel egyszerre nem tölthető!  (Hibakód=&lt;M115&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="fatalerror">
-            <CalcId>101001</CalcId>
+            <CalcId>3</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Adószám és adóazonosító jel közül az egyiket ki kell tölteni!  (Hibakód=&lt;M116&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="fatalerror">
-            <CalcId>101002</CalcId>
+            <CalcId>149</CalcId>
             <Msg>[Kérelem azonosítása/Kérelem azonosítása] Hiánypótlás és javítás egyszerre nem jelölhető!  (Hibakód=&lt;M117&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="fatalerror">
-            <CalcId>101003</CalcId>
+            <CalcId>12</CalcId>
             <Msg>[Kérelem azonosítása/Kérelem azonosítása] Ha hiánypótlást vagy javítást jelölt, akkor hivatkozott ügyszám kitöltése kötelező!   (Hibakód=&lt;M118&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="fatalerror">
-            <CalcId>101004</CalcId>
+            <CalcId>13</CalcId>
             <Msg>[Kérelem azonosítása/Kérelem azonosítása] Ha megadta a hivatkozott ügyszámot, akkor hiánypótlás vagy javítás jelölése kötelező!  (Hibakód=&lt;M119&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="fatalerror">
-            <CalcId>101005</CalcId>
+            <CalcId>150</CalcId>
             <Msg>[Kérelem azonosítása/Kérelem azonosítása] Az időszak vége nem lehet korábbi az időszak kezdeténél!  (Hibakód=&lt;M120&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
-            <CalcId>101006</CalcId>
+            <CalcId>20</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai] A dohánygyártmány kiszerelését és kiskereskedelmi árát meg kell megadni!  (Hibakód=&lt;M031&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="fatalerror">
-            <CalcId>101007</CalcId>
+            <CalcId>21</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai] A dohánygyártmány kiszerelését és a dohánygyártmány kiskereskedelmi árát csak dohnyterméknél kell megadni!  (Hibakód=&lt;M032&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="fatalerror">
-            <CalcId>101008</CalcId>
+            <CalcId>22</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] A dohánygyártmány kiszerelését és kiskereskedelmi árát meg kell megadni!  (Hibakód=&lt;M083&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="fatalerror">
-            <CalcId>101009</CalcId>
+            <CalcId>23</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] A dohánygyártmány kiszerelését és a dohánygyártmány kiskereskedelmi árát csak dohnyterméknél kell megadni!  (Hibakód=&lt;M084&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="fatalerror">
-            <CalcId>101010</CalcId>
+            <CalcId>31</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai] Ha az adóraktári készlet típusát kitöltötte, akkor a jogcímkódot meg kell adni!   (Hibakód=&lt;M033&gt;)</Msg>
         </Message>
         <Message id="12" msgLevel="fatalerror">
-            <CalcId>101011</CalcId>
+            <CalcId>159</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai] A termék adatai közül az Adóraktári készlet típusa, KN-kód, Fajtakód és Mértékegység kitöltése kötelező!   (Hibakód=&lt;M034&gt;)</Msg>
         </Message>
         <Message id="13" msgLevel="fatalerror">
-            <CalcId>101012</CalcId>
+            <CalcId>161</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai] Ha kitöltötte Termékkészlet változás adatokat, akkor a hozzá tartozó termék adatokat is ki kell tölteni!   (Hibakód=&lt;M035&gt;)</Msg>
         </Message>
         <Message id="14" msgLevel="fatalerror">
-            <CalcId>101013</CalcId>
-            <CalcId>101014</CalcId>
-            <CalcId>101015</CalcId>
-            <CalcId>101016</CalcId>
-            <CalcId>101017</CalcId>
-            <CalcId>101018</CalcId>
-            <CalcId>101019</CalcId>
-            <CalcId>101020</CalcId>
-            <CalcId>101021</CalcId>
-            <CalcId>101022</CalcId>
-            <CalcId>101023</CalcId>
-            <CalcId>101024</CalcId>
-            <CalcId>101025</CalcId>
-            <CalcId>101026</CalcId>
-            <CalcId>101027</CalcId>
-            <CalcId>101028</CalcId>
-            <CalcId>101029</CalcId>
-            <CalcId>101030</CalcId>
-            <CalcId>101031</CalcId>
-            <CalcId>101032</CalcId>
-            <CalcId>101033</CalcId>
-            <CalcId>101034</CalcId>
-            <CalcId>101035</CalcId>
-            <CalcId>101036</CalcId>
-            <CalcId>101037</CalcId>
-            <CalcId>101038</CalcId>
-            <CalcId>101039</CalcId>
-            <CalcId>101040</CalcId>
-            <CalcId>101041</CalcId>
-            <CalcId>101042</CalcId>
-            <CalcId>101043</CalcId>
-            <CalcId>101044</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100032</CalcId>
             <Msg>[Termékkészlet adatok/Termékkészlet-változás adatai] A Jogcímkódot és Mennyiséget kötelező kitölteni!  (Hibakód=&lt;M036&gt;)</Msg>
         </Message>
         <Message id="15" msgLevel="fatalerror">
-            <CalcId>101045</CalcId>
+            <CalcId>38</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] Adóraktári készlettípus választásakor legalább egy jogcímet meg kell adni!  (Hibakód=&lt;M085&gt;)</Msg>
         </Message>
         <Message id="16" msgLevel="fatalerror">
-            <CalcId>101046</CalcId>
+            <CalcId>160</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] Az Adóraktári készlet típusa, a KN-kód, a Fajtakód és Mértékegység megadása kötelező!  (Hibakód=&lt;M086&gt;)</Msg>
         </Message>
         <Message id="17" msgLevel="fatalerror">
-            <CalcId>101047</CalcId>
+            <CalcId>162</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] Ha kitöltötte Termékkészlet változás adatokat, akkor a hozzá tartozó termék adatokat is ki kell tölteni!  (Hibakód=&lt;M087&gt;)</Msg>
         </Message>
         <Message id="18" msgLevel="fatalerror">
-            <CalcId>101048</CalcId>
-            <CalcId>101049</CalcId>
-            <CalcId>101050</CalcId>
-            <CalcId>101051</CalcId>
-            <CalcId>101052</CalcId>
-            <CalcId>101053</CalcId>
-            <CalcId>101054</CalcId>
-            <CalcId>101055</CalcId>
-            <CalcId>101056</CalcId>
-            <CalcId>101057</CalcId>
-            <CalcId>101058</CalcId>
-            <CalcId>101059</CalcId>
-            <CalcId>101060</CalcId>
-            <CalcId>101061</CalcId>
-            <CalcId>101062</CalcId>
-            <CalcId>101063</CalcId>
-            <CalcId>101064</CalcId>
-            <CalcId>101065</CalcId>
-            <CalcId>101066</CalcId>
-            <CalcId>101067</CalcId>
+            <CalcId>100033</CalcId>
+            <CalcId>100034</CalcId>
+            <CalcId>100035</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100037</CalcId>
+            <CalcId>100038</CalcId>
+            <CalcId>100039</CalcId>
+            <CalcId>100040</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100042</CalcId>
+            <CalcId>100043</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100045</CalcId>
+            <CalcId>100046</CalcId>
+            <CalcId>100047</CalcId>
+            <CalcId>100048</CalcId>
+            <CalcId>100049</CalcId>
+            <CalcId>100050</CalcId>
+            <CalcId>100051</CalcId>
+            <CalcId>100052</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] A  Jogcímkódot és Mennyiséget kötelező kitölteni!  (Hibakód=&lt;M088&gt;)</Msg>
         </Message>
         <Message id="19" msgLevel="fatalerror">
-            <CalcId>101068</CalcId>
-            <CalcId>101069</CalcId>
-            <CalcId>101070</CalcId>
-            <CalcId>101071</CalcId>
-            <CalcId>101072</CalcId>
-            <CalcId>101073</CalcId>
-            <CalcId>101074</CalcId>
-            <CalcId>101075</CalcId>
-            <CalcId>101076</CalcId>
-            <CalcId>101077</CalcId>
-            <CalcId>101078</CalcId>
-            <CalcId>101079</CalcId>
-            <CalcId>101080</CalcId>
-            <CalcId>101081</CalcId>
-            <CalcId>101082</CalcId>
-            <CalcId>101083</CalcId>
-            <CalcId>101084</CalcId>
-            <CalcId>101085</CalcId>
-            <CalcId>101086</CalcId>
-            <CalcId>101087</CalcId>
+            <CalcId>100053</CalcId>
+            <CalcId>100054</CalcId>
+            <CalcId>100055</CalcId>
+            <CalcId>100056</CalcId>
+            <CalcId>100057</CalcId>
+            <CalcId>100058</CalcId>
+            <CalcId>100059</CalcId>
+            <CalcId>100060</CalcId>
+            <CalcId>100061</CalcId>
+            <CalcId>100062</CalcId>
+            <CalcId>100063</CalcId>
+            <CalcId>100064</CalcId>
+            <CalcId>100065</CalcId>
+            <CalcId>100066</CalcId>
+            <CalcId>100067</CalcId>
+            <CalcId>100068</CalcId>
+            <CalcId>100069</CalcId>
+            <CalcId>100070</CalcId>
+            <CalcId>100071</CalcId>
+            <CalcId>100072</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] 32201, 32211 és 32300 jogcímek kivételével kötelező kitölteni az átvevő nevét és címét!  (Hibakód=&lt;M089&gt;)</Msg>
         </Message>
         <Message id="20" msgLevel="fatalerror">
-            <CalcId>101088</CalcId>
-            <CalcId>101089</CalcId>
-            <CalcId>101090</CalcId>
-            <CalcId>101091</CalcId>
-            <CalcId>101092</CalcId>
-            <CalcId>101093</CalcId>
-            <CalcId>101094</CalcId>
-            <CalcId>101095</CalcId>
-            <CalcId>101096</CalcId>
-            <CalcId>101097</CalcId>
-            <CalcId>101098</CalcId>
-            <CalcId>101099</CalcId>
-            <CalcId>101100</CalcId>
-            <CalcId>101101</CalcId>
-            <CalcId>101102</CalcId>
-            <CalcId>101103</CalcId>
-            <CalcId>101104</CalcId>
-            <CalcId>101105</CalcId>
-            <CalcId>101106</CalcId>
-            <CalcId>101107</CalcId>
+            <CalcId>100073</CalcId>
+            <CalcId>100074</CalcId>
+            <CalcId>100075</CalcId>
+            <CalcId>100076</CalcId>
+            <CalcId>100077</CalcId>
+            <CalcId>100078</CalcId>
+            <CalcId>100079</CalcId>
+            <CalcId>100080</CalcId>
+            <CalcId>100081</CalcId>
+            <CalcId>100082</CalcId>
+            <CalcId>100083</CalcId>
+            <CalcId>100084</CalcId>
+            <CalcId>100085</CalcId>
+            <CalcId>100086</CalcId>
+            <CalcId>100087</CalcId>
+            <CalcId>100088</CalcId>
+            <CalcId>100089</CalcId>
+            <CalcId>100090</CalcId>
+            <CalcId>100091</CalcId>
+            <CalcId>100092</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] 32202, 32205, 32207 és 32213 jogcímnél kötelező kitölteni az átvevő engedélyszámát!  (Hibakód=&lt;M090&gt;)</Msg>
         </Message>
         <Message id="21" msgLevel="fatalerror">
-            <CalcId>101108</CalcId>
-            <CalcId>101109</CalcId>
-            <CalcId>101110</CalcId>
-            <CalcId>101111</CalcId>
-            <CalcId>101112</CalcId>
-            <CalcId>101113</CalcId>
-            <CalcId>101114</CalcId>
-            <CalcId>101115</CalcId>
-            <CalcId>101116</CalcId>
-            <CalcId>101117</CalcId>
-            <CalcId>101118</CalcId>
-            <CalcId>101119</CalcId>
-            <CalcId>101120</CalcId>
-            <CalcId>101121</CalcId>
-            <CalcId>101122</CalcId>
-            <CalcId>101123</CalcId>
-            <CalcId>101124</CalcId>
-            <CalcId>101125</CalcId>
-            <CalcId>101126</CalcId>
-            <CalcId>101127</CalcId>
+            <CalcId>100093</CalcId>
+            <CalcId>100094</CalcId>
+            <CalcId>100095</CalcId>
+            <CalcId>100096</CalcId>
+            <CalcId>100097</CalcId>
+            <CalcId>100098</CalcId>
+            <CalcId>100099</CalcId>
+            <CalcId>100100</CalcId>
+            <CalcId>100101</CalcId>
+            <CalcId>100102</CalcId>
+            <CalcId>100103</CalcId>
+            <CalcId>100104</CalcId>
+            <CalcId>100105</CalcId>
+            <CalcId>100106</CalcId>
+            <CalcId>100107</CalcId>
+            <CalcId>100108</CalcId>
+            <CalcId>100109</CalcId>
+            <CalcId>100110</CalcId>
+            <CalcId>100111</CalcId>
+            <CalcId>100112</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] 32202, 32203, 32204, 32205, 32206, 32207, 32208, 32209, 32210 és 32212 jogcímnél kötelező kitölteni az átvevő adószámát!  (Hibakód=&lt;M091&gt;)</Msg>
         </Message>
         <Message id="22" msgLevel="fatalerror">
-            <CalcId>101128</CalcId>
-            <CalcId>101129</CalcId>
-            <CalcId>101130</CalcId>
-            <CalcId>101131</CalcId>
-            <CalcId>101132</CalcId>
-            <CalcId>101133</CalcId>
-            <CalcId>101134</CalcId>
-            <CalcId>101135</CalcId>
-            <CalcId>101136</CalcId>
-            <CalcId>101137</CalcId>
-            <CalcId>101138</CalcId>
-            <CalcId>101139</CalcId>
-            <CalcId>101140</CalcId>
-            <CalcId>101141</CalcId>
-            <CalcId>101142</CalcId>
-            <CalcId>101143</CalcId>
-            <CalcId>101144</CalcId>
-            <CalcId>101145</CalcId>
-            <CalcId>101146</CalcId>
-            <CalcId>101147</CalcId>
+            <CalcId>100113</CalcId>
+            <CalcId>100114</CalcId>
+            <CalcId>100115</CalcId>
+            <CalcId>100116</CalcId>
+            <CalcId>100117</CalcId>
+            <CalcId>100118</CalcId>
+            <CalcId>100119</CalcId>
+            <CalcId>100120</CalcId>
+            <CalcId>100121</CalcId>
+            <CalcId>100122</CalcId>
+            <CalcId>100123</CalcId>
+            <CalcId>100124</CalcId>
+            <CalcId>100125</CalcId>
+            <CalcId>100126</CalcId>
+            <CalcId>100127</CalcId>
+            <CalcId>100128</CalcId>
+            <CalcId>100129</CalcId>
+            <CalcId>100130</CalcId>
+            <CalcId>100131</CalcId>
+            <CalcId>100132</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] 32201 jogcím kivételével kötelező kitölteni a bizonylat számát!  (Hibakód=&lt;M092&gt;)</Msg>
         </Message>
         <Message id="23" msgLevel="fatalerror">
-            <CalcId>101148</CalcId>
-            <CalcId>101149</CalcId>
-            <CalcId>101150</CalcId>
-            <CalcId>101151</CalcId>
-            <CalcId>101152</CalcId>
-            <CalcId>101153</CalcId>
-            <CalcId>101154</CalcId>
-            <CalcId>101155</CalcId>
-            <CalcId>101156</CalcId>
-            <CalcId>101157</CalcId>
-            <CalcId>101158</CalcId>
-            <CalcId>101159</CalcId>
-            <CalcId>101160</CalcId>
-            <CalcId>101161</CalcId>
-            <CalcId>101162</CalcId>
-            <CalcId>101163</CalcId>
-            <CalcId>101164</CalcId>
-            <CalcId>101165</CalcId>
-            <CalcId>101166</CalcId>
-            <CalcId>101167</CalcId>
+            <CalcId>100133</CalcId>
+            <CalcId>100134</CalcId>
+            <CalcId>100135</CalcId>
+            <CalcId>100136</CalcId>
+            <CalcId>100137</CalcId>
+            <CalcId>100138</CalcId>
+            <CalcId>100139</CalcId>
+            <CalcId>100140</CalcId>
+            <CalcId>100141</CalcId>
+            <CalcId>100142</CalcId>
+            <CalcId>100143</CalcId>
+            <CalcId>100144</CalcId>
+            <CalcId>100145</CalcId>
+            <CalcId>100146</CalcId>
+            <CalcId>100147</CalcId>
+            <CalcId>100148</CalcId>
+            <CalcId>100149</CalcId>
+            <CalcId>100150</CalcId>
+            <CalcId>100151</CalcId>
+            <CalcId>100152</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] 32201  jogcímnél nem tölthető az átvevő adószáma!  (Hibakód=&lt;M093&gt;)</Msg>
         </Message>
         <Message id="24" msgLevel="fatalerror">
-            <CalcId>101168</CalcId>
-            <CalcId>101169</CalcId>
-            <CalcId>101170</CalcId>
-            <CalcId>101171</CalcId>
-            <CalcId>101172</CalcId>
-            <CalcId>101173</CalcId>
-            <CalcId>101174</CalcId>
-            <CalcId>101175</CalcId>
-            <CalcId>101176</CalcId>
-            <CalcId>101177</CalcId>
-            <CalcId>101178</CalcId>
-            <CalcId>101179</CalcId>
-            <CalcId>101180</CalcId>
-            <CalcId>101181</CalcId>
-            <CalcId>101182</CalcId>
-            <CalcId>101183</CalcId>
-            <CalcId>101184</CalcId>
-            <CalcId>101185</CalcId>
-            <CalcId>101186</CalcId>
-            <CalcId>101187</CalcId>
-            <CalcId>101188</CalcId>
-            <CalcId>101189</CalcId>
-            <CalcId>101190</CalcId>
-            <CalcId>101191</CalcId>
-            <CalcId>101192</CalcId>
-            <CalcId>101193</CalcId>
-            <CalcId>101194</CalcId>
-            <CalcId>101195</CalcId>
-            <CalcId>101196</CalcId>
-            <CalcId>101197</CalcId>
-            <CalcId>101198</CalcId>
-            <CalcId>101199</CalcId>
+            <CalcId>100153</CalcId>
+            <CalcId>100154</CalcId>
+            <CalcId>100155</CalcId>
+            <CalcId>100156</CalcId>
+            <CalcId>100157</CalcId>
+            <CalcId>100158</CalcId>
+            <CalcId>100159</CalcId>
+            <CalcId>100160</CalcId>
+            <CalcId>100161</CalcId>
+            <CalcId>100162</CalcId>
+            <CalcId>100163</CalcId>
+            <CalcId>100164</CalcId>
+            <CalcId>100165</CalcId>
+            <CalcId>100166</CalcId>
+            <CalcId>100167</CalcId>
+            <CalcId>100168</CalcId>
+            <CalcId>100169</CalcId>
+            <CalcId>100170</CalcId>
+            <CalcId>100171</CalcId>
+            <CalcId>100172</CalcId>
+            <CalcId>100173</CalcId>
+            <CalcId>100174</CalcId>
+            <CalcId>100175</CalcId>
+            <CalcId>100176</CalcId>
+            <CalcId>100177</CalcId>
+            <CalcId>100178</CalcId>
+            <CalcId>100179</CalcId>
+            <CalcId>100180</CalcId>
+            <CalcId>100181</CalcId>
+            <CalcId>100182</CalcId>
+            <CalcId>100183</CalcId>
+            <CalcId>100184</CalcId>
             <Msg>[Előállított nem jövedéki termék és az adófizetési kötelezettség alól mentesült jövedéki termék/Termékadatok] A Termékadat mezőcsoportot ki kell tölteni!  (Hibakód=&lt;M105&gt;)</Msg>
         </Message>
         <Message id="25" msgLevel="fatalerror">
-            <CalcId>101200</CalcId>
+            <CalcId>178</CalcId>
             <Msg>[Kérelem azonosítása/Kérelem azonosítása] Az időszak kezdő és befejező év-hó adatának meg kell egyeznie.  (Hibakód=&lt;M122&gt;)</Msg>
         </Message>
         <Message id="26" msgLevel="fatalerror">
-            <CalcId>101201</CalcId>
+            <CalcId>179</CalcId>
             <Msg>[Kérelem azonosítása/Kérelem azonosítása] Havi időszak bejelentésekor az időszak kezdete a hónap első napja kell legyen!  (Hibakód=&lt;M123&gt;)</Msg>
         </Message>
         <Message id="27" msgLevel="fatalerror">
-            <CalcId>101202</CalcId>
+            <CalcId>180</CalcId>
             <Msg>[Kérelem aznosítása/Kérelem azonosítása] Havi időszaknál az időszak vége a hónp utolsó napj kell legyen!  (Hibakód=&lt;M124&gt;)</Msg>
         </Message>
         <Message id="28" msgLevel="fatalerror">
-            <CalcId>101203</CalcId>
+            <CalcId>182</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai] 3-as adóraktári kkészlettípus választásakor lehet a fajtakód értékének kezdete 5, vagy, 6, vagy 7!  (Hibakód=&lt;M037&gt;)</Msg>
         </Message>
         <Message id="29" msgLevel="fatalerror">
-            <CalcId>101204</CalcId>
-            <CalcId>101205</CalcId>
-            <CalcId>101206</CalcId>
-            <CalcId>101207</CalcId>
-            <CalcId>101208</CalcId>
-            <CalcId>101209</CalcId>
-            <CalcId>101210</CalcId>
-            <CalcId>101211</CalcId>
-            <CalcId>101212</CalcId>
-            <CalcId>101213</CalcId>
-            <CalcId>101214</CalcId>
-            <CalcId>101215</CalcId>
-            <CalcId>101216</CalcId>
-            <CalcId>101217</CalcId>
-            <CalcId>101218</CalcId>
-            <CalcId>101219</CalcId>
-            <CalcId>101220</CalcId>
-            <CalcId>101221</CalcId>
-            <CalcId>101222</CalcId>
-            <CalcId>101223</CalcId>
-            <CalcId>101224</CalcId>
-            <CalcId>101225</CalcId>
-            <CalcId>101226</CalcId>
-            <CalcId>101227</CalcId>
-            <CalcId>101228</CalcId>
-            <CalcId>101229</CalcId>
-            <CalcId>101230</CalcId>
-            <CalcId>101231</CalcId>
-            <CalcId>101232</CalcId>
-            <CalcId>101233</CalcId>
-            <CalcId>101234</CalcId>
-            <CalcId>101235</CalcId>
+            <CalcId>100185</CalcId>
+            <CalcId>100186</CalcId>
+            <CalcId>100187</CalcId>
+            <CalcId>100188</CalcId>
+            <CalcId>100189</CalcId>
+            <CalcId>100190</CalcId>
+            <CalcId>100191</CalcId>
+            <CalcId>100192</CalcId>
+            <CalcId>100193</CalcId>
+            <CalcId>100194</CalcId>
+            <CalcId>100195</CalcId>
+            <CalcId>100196</CalcId>
+            <CalcId>100197</CalcId>
+            <CalcId>100198</CalcId>
+            <CalcId>100199</CalcId>
+            <CalcId>100200</CalcId>
+            <CalcId>100201</CalcId>
+            <CalcId>100202</CalcId>
+            <CalcId>100203</CalcId>
+            <CalcId>100204</CalcId>
+            <CalcId>100205</CalcId>
+            <CalcId>100206</CalcId>
+            <CalcId>100207</CalcId>
+            <CalcId>100208</CalcId>
+            <CalcId>100209</CalcId>
+            <CalcId>100210</CalcId>
+            <CalcId>100211</CalcId>
+            <CalcId>100212</CalcId>
+            <CalcId>100213</CalcId>
+            <CalcId>100214</CalcId>
+            <CalcId>100215</CalcId>
+            <CalcId>100216</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai] Új fajtakódnál a H3, vagy újabb adómérték választható!  (Hibakód=&lt;M038&gt;)</Msg>
         </Message>
         <Message id="30" msgLevel="fatalerror">
-            <CalcId>101236</CalcId>
-            <CalcId>101237</CalcId>
-            <CalcId>101238</CalcId>
-            <CalcId>101239</CalcId>
-            <CalcId>101240</CalcId>
-            <CalcId>101241</CalcId>
-            <CalcId>101242</CalcId>
-            <CalcId>101243</CalcId>
-            <CalcId>101244</CalcId>
-            <CalcId>101245</CalcId>
-            <CalcId>101246</CalcId>
-            <CalcId>101247</CalcId>
-            <CalcId>101248</CalcId>
-            <CalcId>101249</CalcId>
-            <CalcId>101250</CalcId>
-            <CalcId>101251</CalcId>
-            <CalcId>101252</CalcId>
-            <CalcId>101253</CalcId>
-            <CalcId>101254</CalcId>
-            <CalcId>101255</CalcId>
-            <CalcId>101256</CalcId>
-            <CalcId>101257</CalcId>
-            <CalcId>101258</CalcId>
-            <CalcId>101259</CalcId>
-            <CalcId>101260</CalcId>
-            <CalcId>101261</CalcId>
-            <CalcId>101262</CalcId>
-            <CalcId>101263</CalcId>
-            <CalcId>101264</CalcId>
-            <CalcId>101265</CalcId>
-            <CalcId>101266</CalcId>
-            <CalcId>101267</CalcId>
+            <CalcId>100217</CalcId>
+            <CalcId>100218</CalcId>
+            <CalcId>100219</CalcId>
+            <CalcId>100220</CalcId>
+            <CalcId>100221</CalcId>
+            <CalcId>100222</CalcId>
+            <CalcId>100223</CalcId>
+            <CalcId>100224</CalcId>
+            <CalcId>100225</CalcId>
+            <CalcId>100226</CalcId>
+            <CalcId>100227</CalcId>
+            <CalcId>100228</CalcId>
+            <CalcId>100229</CalcId>
+            <CalcId>100230</CalcId>
+            <CalcId>100231</CalcId>
+            <CalcId>100232</CalcId>
+            <CalcId>100233</CalcId>
+            <CalcId>100234</CalcId>
+            <CalcId>100235</CalcId>
+            <CalcId>100236</CalcId>
+            <CalcId>100237</CalcId>
+            <CalcId>100238</CalcId>
+            <CalcId>100239</CalcId>
+            <CalcId>100240</CalcId>
+            <CalcId>100241</CalcId>
+            <CalcId>100242</CalcId>
+            <CalcId>100243</CalcId>
+            <CalcId>100244</CalcId>
+            <CalcId>100245</CalcId>
+            <CalcId>100246</CalcId>
+            <CalcId>100247</CalcId>
+            <CalcId>100248</CalcId>
             <Msg>Termékkészlet adatok/Termékkészlet-változás adatok] 3-as adóraktári készlet típusnál vagy  21000, 22100, 32703 jogcímnél az Adómérték kód megadása kötelező!  (Hibakód=&lt;M039&gt;)</Msg>
         </Message>
         <Message id="31" msgLevel="fatalerror">
-            <CalcId>101268</CalcId>
-            <CalcId>101269</CalcId>
-            <CalcId>101270</CalcId>
-            <CalcId>101271</CalcId>
-            <CalcId>101272</CalcId>
-            <CalcId>101273</CalcId>
-            <CalcId>101274</CalcId>
-            <CalcId>101275</CalcId>
-            <CalcId>101276</CalcId>
-            <CalcId>101277</CalcId>
-            <CalcId>101278</CalcId>
-            <CalcId>101279</CalcId>
-            <CalcId>101280</CalcId>
-            <CalcId>101281</CalcId>
-            <CalcId>101282</CalcId>
-            <CalcId>101283</CalcId>
-            <CalcId>101284</CalcId>
-            <CalcId>101285</CalcId>
-            <CalcId>101286</CalcId>
-            <CalcId>101287</CalcId>
-            <CalcId>101288</CalcId>
-            <CalcId>101289</CalcId>
-            <CalcId>101290</CalcId>
-            <CalcId>101291</CalcId>
-            <CalcId>101292</CalcId>
-            <CalcId>101293</CalcId>
-            <CalcId>101294</CalcId>
-            <CalcId>101295</CalcId>
-            <CalcId>101296</CalcId>
-            <CalcId>101297</CalcId>
-            <CalcId>101298</CalcId>
-            <CalcId>101299</CalcId>
+            <CalcId>100249</CalcId>
+            <CalcId>100250</CalcId>
+            <CalcId>100251</CalcId>
+            <CalcId>100252</CalcId>
+            <CalcId>100253</CalcId>
+            <CalcId>100254</CalcId>
+            <CalcId>100255</CalcId>
+            <CalcId>100256</CalcId>
+            <CalcId>100257</CalcId>
+            <CalcId>100258</CalcId>
+            <CalcId>100259</CalcId>
+            <CalcId>100260</CalcId>
+            <CalcId>100261</CalcId>
+            <CalcId>100262</CalcId>
+            <CalcId>100263</CalcId>
+            <CalcId>100264</CalcId>
+            <CalcId>100265</CalcId>
+            <CalcId>100266</CalcId>
+            <CalcId>100267</CalcId>
+            <CalcId>100268</CalcId>
+            <CalcId>100269</CalcId>
+            <CalcId>100270</CalcId>
+            <CalcId>100271</CalcId>
+            <CalcId>100272</CalcId>
+            <CalcId>100273</CalcId>
+            <CalcId>100274</CalcId>
+            <CalcId>100275</CalcId>
+            <CalcId>100276</CalcId>
+            <CalcId>100277</CalcId>
+            <CalcId>100278</CalcId>
+            <CalcId>100279</CalcId>
+            <CalcId>100280</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai] A 085 fajtakód csak a 20106 és 30101 jogcímekkel alkalmazható!  (Hibakód=&lt;M040&gt;)</Msg>
         </Message>
         <Message id="32" msgLevel="fatalerror">
-            <CalcId>101300</CalcId>
+            <CalcId>222</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai]  Dohánygyártmánynál a kiszerelést és a kiskereskedelmi árat meg kell adni!  (Hibakód=&lt;M041&gt;)</Msg>
         </Message>
         <Message id="33" msgLevel="fatalerror">
-            <CalcId>101301</CalcId>
+            <CalcId>226</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai]  A 2020. június 30-án készleten lévő - 2020. július 1-én zárjegykötelessé váló - dohánytermékek átvezetését kivéve, a kiszerelés és a kiskereskedelmi eladási ár megadása kötelező!  (Hibakód=&lt;M042&gt;)</Msg>
         </Message>
         <Message id="34" msgLevel="fatalerror">
-            <CalcId>101302</CalcId>
+            <CalcId>223</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai] A dohánygyártmány kiszerelését és kiskereskedelmi árát csak dohányterméknél kell megadni!  (Hibakód=&lt;M043&gt;)</Msg>
         </Message>
         <Message id="35" msgLevel="fatalerror">
-            <CalcId>101303</CalcId>
+            <CalcId>224</CalcId>
             <Msg>[Termékkészlet adatok a szabadforgalomba bocsátásról/Termék adatai]  Dohánygyártmánynál a kiszerelést és a kiskereskedelmi árat meg kell adni!  (Hibakód=&lt;M094&gt;)</Msg>
         </Message>
         <Message id="36" msgLevel="fatalerror">
-            <CalcId>101304</CalcId>
+            <CalcId>227</CalcId>
             <Msg>[Termékkészlet adatok a szabadforgalomba bocsátásról/Termék adatai] A 2020. június 30-án készleten lévő - 2020. július 1-én zárjegykötelessé váló - dohánytermékek átvezetését kivéve, a kiszerelés és a kiskereskedelmi eladási ár megadása kötelező!  (Hibakód=&lt;M095&gt;)</Msg>
         </Message>
         <Message id="37" msgLevel="fatalerror">
-            <CalcId>101305</CalcId>
+            <CalcId>225</CalcId>
             <Msg>[Termékkészlet adatok a szabadforgalomba bocsátásról/Termék adatai] A dohánygyártmány kiszerelését és kiskereskedelmi árát csak dohányterméknél kell megadni!  (Hibakód=&lt;M096&gt;)</Msg>
         </Message>
         <Message id="38" msgLevel="fatalerror">
-            <CalcId>101306</CalcId>
-            <CalcId>101307</CalcId>
-            <CalcId>101308</CalcId>
-            <CalcId>101309</CalcId>
-            <CalcId>101310</CalcId>
-            <CalcId>101311</CalcId>
-            <CalcId>101312</CalcId>
-            <CalcId>101313</CalcId>
-            <CalcId>101314</CalcId>
-            <CalcId>101315</CalcId>
-            <CalcId>101316</CalcId>
-            <CalcId>101317</CalcId>
-            <CalcId>101318</CalcId>
-            <CalcId>101319</CalcId>
-            <CalcId>101320</CalcId>
-            <CalcId>101321</CalcId>
-            <CalcId>101322</CalcId>
-            <CalcId>101323</CalcId>
-            <CalcId>101324</CalcId>
-            <CalcId>101325</CalcId>
-            <CalcId>101326</CalcId>
-            <CalcId>101327</CalcId>
-            <CalcId>101328</CalcId>
-            <CalcId>101329</CalcId>
-            <CalcId>101330</CalcId>
-            <CalcId>101331</CalcId>
-            <CalcId>101332</CalcId>
-            <CalcId>101333</CalcId>
-            <CalcId>101334</CalcId>
-            <CalcId>101335</CalcId>
-            <CalcId>101336</CalcId>
-            <CalcId>101337</CalcId>
+            <CalcId>100281</CalcId>
+            <CalcId>100282</CalcId>
+            <CalcId>100283</CalcId>
+            <CalcId>100284</CalcId>
+            <CalcId>100285</CalcId>
+            <CalcId>100286</CalcId>
+            <CalcId>100287</CalcId>
+            <CalcId>100288</CalcId>
+            <CalcId>100289</CalcId>
+            <CalcId>100290</CalcId>
+            <CalcId>100291</CalcId>
+            <CalcId>100292</CalcId>
+            <CalcId>100293</CalcId>
+            <CalcId>100294</CalcId>
+            <CalcId>100295</CalcId>
+            <CalcId>100296</CalcId>
+            <CalcId>100297</CalcId>
+            <CalcId>100298</CalcId>
+            <CalcId>100299</CalcId>
+            <CalcId>100300</CalcId>
+            <CalcId>100301</CalcId>
+            <CalcId>100302</CalcId>
+            <CalcId>100303</CalcId>
+            <CalcId>100304</CalcId>
+            <CalcId>100305</CalcId>
+            <CalcId>100306</CalcId>
+            <CalcId>100307</CalcId>
+            <CalcId>100308</CalcId>
+            <CalcId>100309</CalcId>
+            <CalcId>100310</CalcId>
+            <CalcId>100311</CalcId>
+            <CalcId>100312</CalcId>
             <Msg>Termékkészlet adatok/Termékkészlet-változás adatok] A 30400 jogcím és 3-as készlet típus csak dohánytermékeknél választható!  (Hibakód=&lt;M044&gt;)</Msg>
         </Message>
         <Message id="39" msgLevel="fatalerror">
-            <CalcId>101338</CalcId>
+            <CalcId>233</CalcId>
             <Msg>Termékkészlet adatok/Termék adatok] A megszűnő KN-kódokat az érvényességük vége dátumot követő 5 évig lehet benyújtani, de kizárólag az érvényességük végét megelőző 5 éves időszakra vonatkozóan.  (Hibakód=&lt;M045&gt;)</Msg>
         </Message>
         <Message id="40" msgLevel="fatalerror">
-            <CalcId>101339</CalcId>
+            <CalcId>234</CalcId>
             <Msg>[Termékkészlet adatok a szabadforgalomba bocsátásról/Termék adatai] A megszűnő KN-kódokat az érvényességük vége dátumot követő 5 évig lehet benyújtani, de kizárólag az érvényességük végét megelőző 5 éves időszakra vonatkozóan.  (Hibakód=&lt;M097&gt;)</Msg>
         </Message>
         <Message id="41" msgLevel="fatalerror">
-            <CalcId>101340</CalcId>
-            <CalcId>101341</CalcId>
-            <CalcId>101342</CalcId>
-            <CalcId>101343</CalcId>
-            <CalcId>101344</CalcId>
-            <CalcId>101345</CalcId>
-            <CalcId>101346</CalcId>
-            <CalcId>101347</CalcId>
-            <CalcId>101348</CalcId>
-            <CalcId>101349</CalcId>
-            <CalcId>101350</CalcId>
-            <CalcId>101351</CalcId>
-            <CalcId>101352</CalcId>
-            <CalcId>101353</CalcId>
-            <CalcId>101354</CalcId>
-            <CalcId>101355</CalcId>
-            <CalcId>101356</CalcId>
-            <CalcId>101357</CalcId>
-            <CalcId>101358</CalcId>
-            <CalcId>101359</CalcId>
-            <CalcId>101360</CalcId>
-            <CalcId>101361</CalcId>
-            <CalcId>101362</CalcId>
-            <CalcId>101363</CalcId>
-            <CalcId>101364</CalcId>
-            <CalcId>101365</CalcId>
-            <CalcId>101366</CalcId>
-            <CalcId>101367</CalcId>
-            <CalcId>101368</CalcId>
-            <CalcId>101369</CalcId>
-            <CalcId>101370</CalcId>
-            <CalcId>101371</CalcId>
+            <CalcId>100313</CalcId>
+            <CalcId>100314</CalcId>
+            <CalcId>100315</CalcId>
+            <CalcId>100316</CalcId>
+            <CalcId>100317</CalcId>
+            <CalcId>100318</CalcId>
+            <CalcId>100319</CalcId>
+            <CalcId>100320</CalcId>
+            <CalcId>100321</CalcId>
+            <CalcId>100322</CalcId>
+            <CalcId>100323</CalcId>
+            <CalcId>100324</CalcId>
+            <CalcId>100325</CalcId>
+            <CalcId>100326</CalcId>
+            <CalcId>100327</CalcId>
+            <CalcId>100328</CalcId>
+            <CalcId>100329</CalcId>
+            <CalcId>100330</CalcId>
+            <CalcId>100331</CalcId>
+            <CalcId>100332</CalcId>
+            <CalcId>100333</CalcId>
+            <CalcId>100334</CalcId>
+            <CalcId>100335</CalcId>
+            <CalcId>100336</CalcId>
+            <CalcId>100337</CalcId>
+            <CalcId>100338</CalcId>
+            <CalcId>100339</CalcId>
+            <CalcId>100340</CalcId>
+            <CalcId>100341</CalcId>
+            <CalcId>100342</CalcId>
+            <CalcId>100343</CalcId>
+            <CalcId>100344</CalcId>
             <Msg>[Termékkészlet adatok/Termék adatai] [01] A megadott KN-kód megszűnt, amellyel egyidejűleg a készleten lévő mennyiséget a 33100 jogcímmel át kell vezetni az új KN-kódra. A megszűnt KN-kódra egyéb adóraktári jogcím a megszűnést követő időszakra vonatkozóan már nem alkalmazható. Kérjük ellenőrizze a helyes kitöltést!  (Hibakód=&lt;M046&gt;)</Msg>
         </Message>
         <Message id="42" msgLevel="error">
-            <CalcId>101372</CalcId>
+            <CalcId>177</CalcId>
             <Msg>[Nyomtatvány] [Főlap] Az adótanácsadó, adószakértő vagy okleveles adószakértő adatait meg kell adni!  (Hibakód=&lt;1083796/M121&gt;)</Msg>
         </Message>
         <Message id="43" msgLevel="error">
-            <CalcId>101373</CalcId>
+            <CalcId>264</CalcId>
             <Msg>[Nyomtatvány] A fajtakód a hatálybalépést megelőzően nem választható! (Hibakód=&lt;264/&gt;)</Msg>
         </Message>
         <Message id="44" msgLevel="error">
-            <CalcId>101374</CalcId>
+            <CalcId>265</CalcId>
             <Msg>[Nyomtatvány] A fajtakód a hatálybalépést megelőzően nem választható! (Hibakód=&lt;265/&gt;)</Msg>
         </Message>
         <Message id="45" msgLevel="error">
-            <CalcId>101375</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100345</CalcId>
+            <CalcId>100346</CalcId>
+            <CalcId>100347</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="46" msgLevel="error">
@@ -9370,7 +9372,77 @@
             <CalcId>274</CalcId>
             <Msg>[Termékkészlet adatok/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M131&gt;)</Msg>
         </Message>
-        <Message id="96" msgLevel="error">
+        <Message id="96" msgLevel="fatalerror">
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <CalcId>276</CalcId>
+            <Msg>[Termékkészlet adatok/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M135&gt;)</Msg>
+        </Message>
+        <Message id="97" msgLevel="fatalerror">
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <CalcId>277</CalcId>
+            <Msg>[Termékkészlet adatok/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható! (Hibakód=&lt;M137&gt;)</Msg>
+        </Message>
+        <Message id="98" msgLevel="error">
             <CalcId>189</CalcId>
             <CalcId>189</CalcId>
             <CalcId>189</CalcId>
@@ -9405,39 +9477,39 @@
             <CalcId>189</CalcId>
             <Msg>feltételes_értéklista2 ( false , 1 , "1,2" ,˙ mátrix_szűrés ( "J28_adokod" , "=" , 3 , "=" , fkod_tipus , true ) ,˙ "adood01" + string ( sor ( self ) ) , [01]_E ) (Hibakód=&lt;189/&gt;)</Msg>
         </Message>
-        <Message id="97" msgLevel="fatalerror">
+        <Message id="99" msgLevel="fatalerror">
             <CalcId>207</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai]  Az adóraktári készlet típusának megagása kötelező!  (Hibakód=&lt;M061&gt;)</Msg>
         </Message>
-        <Message id="98" msgLevel="fatalerror">
+        <Message id="100" msgLevel="fatalerror">
             <CalcId>206</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] A KN-kód kitöltése kötelező!  (Hibakód=&lt;M059&gt;)</Msg>
         </Message>
-        <Message id="99" msgLevel="fatalerror">
+        <Message id="101" msgLevel="fatalerror">
             <CalcId>217</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] A 33013000 KN-kód csak 2020.03.01-től alkalmazható!  (Hibakód=&lt;M060&gt;)</Msg>
         </Message>
-        <Message id="100" msgLevel="fatalerror">
+        <Message id="102" msgLevel="fatalerror">
             <CalcId>205</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] A fajtakód kitöltése kötelező!  (Hibakód=&lt;M058&gt;)</Msg>
         </Message>
-        <Message id="101" msgLevel="fatalerror">
+        <Message id="103" msgLevel="fatalerror">
             <CalcId>198</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] Nem megfelelő mértékegység!  (Hibakód=&lt;M055&gt;)</Msg>
         </Message>
-        <Message id="102" msgLevel="fatalerror">
+        <Message id="104" msgLevel="fatalerror">
             <CalcId>199</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] Nem megfelelő mértékegység!  (Hibakód=&lt;M056&gt;)</Msg>
         </Message>
-        <Message id="103" msgLevel="fatalerror">
+        <Message id="105" msgLevel="fatalerror">
             <CalcId>204</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termék adatai] A mértékegység kitöltése kötelező!  (Hibakód=&lt;M057&gt;)</Msg>
         </Message>
-        <Message id="104" msgLevel="error">
+        <Message id="106" msgLevel="error">
             <CalcId>197</CalcId>
             <Msg>feltételes_értéklista2 ( true , 2 , "2" ,˙ mátrix_szűrés ( "J28_fkod" , ";" , 1 , "=" , ADORAKT_TERM.FKOD02 , true ) ,˙ "jfkod02" ) (Hibakód=&lt;197/&gt;)</Msg>
         </Message>
-        <Message id="105" msgLevel="error">
+        <Message id="107" msgLevel="error">
             <CalcId>185</CalcId>
             <CalcId>185</CalcId>
             <CalcId>185</CalcId>
@@ -9460,7 +9532,7 @@
             <CalcId>185</CalcId>
             <Msg>feltételes_értéklista2 ( false , 1 , "1,2" ,˙ mátrix_szűrés ( "J28_jogcim" , ";" , 4 , "tartalmaz" , ADORAKT_TERM.NYTIPUS02 , true , 5 , "=" , "2" , true ) ,˙ "jogcim01" + string ( sor ( self ) ) , [01]_B ) (Hibakód=&lt;185/&gt;)</Msg>
         </Message>
-        <Message id="106" msgLevel="fatalerror">
+        <Message id="108" msgLevel="fatalerror">
             <CalcId>213</CalcId>
             <CalcId>213</CalcId>
             <CalcId>213</CalcId>
@@ -9483,7 +9555,7 @@
             <CalcId>213</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!   (Hibakód=&lt;M068&gt;)</Msg>
         </Message>
-        <Message id="107" msgLevel="fatalerror">
+        <Message id="109" msgLevel="fatalerror">
             <CalcId>215</CalcId>
             <CalcId>215</CalcId>
             <CalcId>215</CalcId>
@@ -9506,7 +9578,7 @@
             <CalcId>215</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!   (Hibakód=&lt;M069&gt;)</Msg>
         </Message>
-        <Message id="108" msgLevel="fatalerror">
+        <Message id="110" msgLevel="fatalerror">
             <CalcId>219</CalcId>
             <CalcId>219</CalcId>
             <CalcId>219</CalcId>
@@ -9529,7 +9601,7 @@
             <CalcId>219</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!   (Hibakód=&lt;M070&gt;)</Msg>
         </Message>
-        <Message id="109" msgLevel="fatalerror">
+        <Message id="111" msgLevel="fatalerror">
             <CalcId>229</CalcId>
             <CalcId>229</CalcId>
             <CalcId>229</CalcId>
@@ -9552,7 +9624,7 @@
             <CalcId>229</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M071&gt;)</Msg>
         </Message>
-        <Message id="110" msgLevel="fatalerror">
+        <Message id="112" msgLevel="fatalerror">
             <CalcId>236</CalcId>
             <CalcId>236</CalcId>
             <CalcId>236</CalcId>
@@ -9575,7 +9647,7 @@
             <CalcId>236</CalcId>
             <Msg>[Termékkészlet adatok/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M072&gt;)</Msg>
         </Message>
-        <Message id="111" msgLevel="fatalerror">
+        <Message id="113" msgLevel="fatalerror">
             <CalcId>237</CalcId>
             <CalcId>237</CalcId>
             <CalcId>237</CalcId>
@@ -9598,7 +9670,7 @@
             <CalcId>237</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M073&gt;)</Msg>
         </Message>
-        <Message id="112" msgLevel="fatalerror">
+        <Message id="114" msgLevel="fatalerror">
             <CalcId>238</CalcId>
             <CalcId>238</CalcId>
             <CalcId>238</CalcId>
@@ -9621,7 +9693,7 @@
             <CalcId>238</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M074&gt;)</Msg>
         </Message>
-        <Message id="113" msgLevel="fatalerror">
+        <Message id="115" msgLevel="fatalerror">
             <CalcId>242</CalcId>
             <CalcId>242</CalcId>
             <CalcId>242</CalcId>
@@ -9644,7 +9716,7 @@
             <CalcId>242</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M075&gt;)</Msg>
         </Message>
-        <Message id="114" msgLevel="fatalerror">
+        <Message id="116" msgLevel="fatalerror">
             <CalcId>244</CalcId>
             <CalcId>244</CalcId>
             <CalcId>244</CalcId>
@@ -9667,7 +9739,7 @@
             <CalcId>244</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M076&gt;)</Msg>
         </Message>
-        <Message id="115" msgLevel="fatalerror">
+        <Message id="117" msgLevel="fatalerror">
             <CalcId>246</CalcId>
             <CalcId>246</CalcId>
             <CalcId>246</CalcId>
@@ -9690,7 +9762,7 @@
             <CalcId>246</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M077&gt;)</Msg>
         </Message>
-        <Message id="116" msgLevel="fatalerror">
+        <Message id="118" msgLevel="fatalerror">
             <CalcId>248</CalcId>
             <CalcId>248</CalcId>
             <CalcId>248</CalcId>
@@ -9713,7 +9785,7 @@
             <CalcId>248</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M078&gt;)</Msg>
         </Message>
-        <Message id="117" msgLevel="fatalerror">
+        <Message id="119" msgLevel="fatalerror">
             <CalcId>250</CalcId>
             <CalcId>250</CalcId>
             <CalcId>250</CalcId>
@@ -9736,7 +9808,7 @@
             <CalcId>250</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai]Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M079&gt;)</Msg>
         </Message>
-        <Message id="118" msgLevel="fatalerror">
+        <Message id="120" msgLevel="fatalerror">
             <CalcId>252</CalcId>
             <CalcId>252</CalcId>
             <CalcId>252</CalcId>
@@ -9759,7 +9831,7 @@
             <CalcId>252</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M080&gt;)</Msg>
         </Message>
-        <Message id="119" msgLevel="fatalerror">
+        <Message id="121" msgLevel="fatalerror">
             <CalcId>257</CalcId>
             <CalcId>257</CalcId>
             <CalcId>257</CalcId>
@@ -9782,7 +9854,7 @@
             <CalcId>257</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M081&gt;)</Msg>
         </Message>
-        <Message id="120" msgLevel="fatalerror">
+        <Message id="122" msgLevel="fatalerror">
             <CalcId>259</CalcId>
             <CalcId>259</CalcId>
             <CalcId>259</CalcId>
@@ -9805,7 +9877,7 @@
             <CalcId>259</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M082&gt;)</Msg>
         </Message>
-        <Message id="121" msgLevel="fatalerror">
+        <Message id="123" msgLevel="fatalerror">
             <CalcId>262</CalcId>
             <CalcId>262</CalcId>
             <CalcId>262</CalcId>
@@ -9828,7 +9900,7 @@
             <CalcId>262</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M126&gt;)</Msg>
         </Message>
-        <Message id="122" msgLevel="fatalerror">
+        <Message id="124" msgLevel="fatalerror">
             <CalcId>270</CalcId>
             <CalcId>270</CalcId>
             <CalcId>270</CalcId>
@@ -9851,7 +9923,7 @@
             <CalcId>270</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M127&gt;)</Msg>
         </Message>
-        <Message id="123" msgLevel="fatalerror">
+        <Message id="125" msgLevel="fatalerror">
             <CalcId>272</CalcId>
             <CalcId>272</CalcId>
             <CalcId>272</CalcId>
@@ -9874,7 +9946,7 @@
             <CalcId>272</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható!  (Hibakód=&lt;M125&gt;)</Msg>
         </Message>
-        <Message id="124" msgLevel="fatalerror">
+        <Message id="126" msgLevel="fatalerror">
             <CalcId>275</CalcId>
             <CalcId>275</CalcId>
             <CalcId>275</CalcId>
@@ -9897,7 +9969,53 @@
             <CalcId>275</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható! (Hibakód=&lt;M132&gt;)</Msg>
         </Message>
-        <Message id="125" msgLevel="fatalerror">
+        <Message id="127" msgLevel="fatalerror">
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <CalcId>278</CalcId>
+            <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható! (Hibakód=&lt;M136&gt;)</Msg>
+        </Message>
+        <Message id="128" msgLevel="fatalerror">
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <CalcId>279</CalcId>
+            <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Az adómérték a hatálybalépést megelőzően nem választható! (Hibakód=&lt;M138&gt;)</Msg>
+        </Message>
+        <Message id="129" msgLevel="fatalerror">
             <CalcId>147</CalcId>
             <CalcId>147</CalcId>
             <CalcId>147</CalcId>
@@ -9920,7 +10038,7 @@
             <CalcId>147</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] 32202, 32205, 32206, 32207 jogcímeknél az engedélyszám HU-val kezdődik és 13 karakter hosszú!  (Hibakód=&lt;M064&gt;)</Msg>
         </Message>
-        <Message id="126" msgLevel="fatalerror">
+        <Message id="130" msgLevel="fatalerror">
             <CalcId>167</CalcId>
             <CalcId>167</CalcId>
             <CalcId>167</CalcId>
@@ -9943,7 +10061,7 @@
             <CalcId>167</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Jogcímhez nem megfelelő engedélyszám (az engedélyszám 10. poziciója 3)!   (Hibakód=&lt;M065&gt;)</Msg>
         </Message>
-        <Message id="127" msgLevel="fatalerror">
+        <Message id="131" msgLevel="fatalerror">
             <CalcId>168</CalcId>
             <CalcId>168</CalcId>
             <CalcId>168</CalcId>
@@ -9966,7 +10084,7 @@
             <CalcId>168</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Jogcímhez nem megfelelő engedélyszám (az engedélyszám 10. poziciója 5)!   (Hibakód=&lt;M066&gt;)</Msg>
         </Message>
-        <Message id="128" msgLevel="fatalerror">
+        <Message id="132" msgLevel="fatalerror">
             <CalcId>169</CalcId>
             <CalcId>169</CalcId>
             <CalcId>169</CalcId>
@@ -9989,7 +10107,7 @@
             <CalcId>169</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Jogcímhez nem megfelelő engedélyszám (az engedélyszám 10. poziciója F)!   (Hibakód=&lt;M067&gt;)</Msg>
         </Message>
-        <Message id="129" msgLevel="fatalerror">
+        <Message id="133" msgLevel="fatalerror">
             <CalcId>145</CalcId>
             <CalcId>145</CalcId>
             <CalcId>145</CalcId>
@@ -10012,7 +10130,7 @@
             <CalcId>145</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] 32202, 32203, 32205, 32206, 32207, 32208 jogcímeknél az adószám 8 karakter hosszú kell legyen!  (Hibakód=&lt;M062&gt;)</Msg>
         </Message>
-        <Message id="130" msgLevel="fatalerror">
+        <Message id="134" msgLevel="fatalerror">
             <CalcId>146</CalcId>
             <CalcId>146</CalcId>
             <CalcId>146</CalcId>
@@ -10035,7 +10153,7 @@
             <CalcId>146</CalcId>
             <Msg>[Termékkészlet-adatok a szabadforgalomba bocsátásról/Termékkészlet-változás adatai] Hibás az adószám!  (Hibakód=&lt;M063&gt;)</Msg>
         </Message>
-        <Message id="131" msgLevel="fatalerror">
+        <Message id="135" msgLevel="fatalerror">
             <CalcId>190</CalcId>
             <CalcId>190</CalcId>
             <CalcId>190</CalcId>
@@ -10070,25 +10188,25 @@
             <CalcId>190</CalcId>
             <Msg>[Termékkészlet adatok/Termékkészlet-változás adatok] A 20309 jogcím csak 2017.12.31-ig alkalmazható!  (Hibakód=&lt;M012&gt;)</Msg>
         </Message>
-        <Message id="132" msgLevel="error">
-            <CalcId>100005</CalcId>
-            <CalcId>100006</CalcId>
-            <CalcId>100007</CalcId>
-            <CalcId>100008</CalcId>
-            <CalcId>100023</CalcId>
-            <CalcId>100009</CalcId>
-            <CalcId>100010</CalcId>
-            <CalcId>100004</CalcId>
-            <CalcId>100030</CalcId>
-            <CalcId>100012</CalcId>
-            <CalcId>100014</CalcId>
-            <CalcId>100016</CalcId>
-            <CalcId>100018</CalcId>
-            <CalcId>100020</CalcId>
-            <CalcId>100022</CalcId>
-            <CalcId>100025</CalcId>
-            <CalcId>100027</CalcId>
-            <CalcId>100029</CalcId>
+        <Message id="136" msgLevel="error">
+            <CalcId>100349</CalcId>
+            <CalcId>100350</CalcId>
+            <CalcId>100351</CalcId>
+            <CalcId>100352</CalcId>
+            <CalcId>100367</CalcId>
+            <CalcId>100353</CalcId>
+            <CalcId>100354</CalcId>
+            <CalcId>100348</CalcId>
+            <CalcId>100374</CalcId>
+            <CalcId>100356</CalcId>
+            <CalcId>100358</CalcId>
+            <CalcId>100360</CalcId>
+            <CalcId>100362</CalcId>
+            <CalcId>100364</CalcId>
+            <CalcId>100366</CalcId>
+            <CalcId>100369</CalcId>
+            <CalcId>100371</CalcId>
+            <CalcId>100373</CalcId>
             <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120003</SearchFieldGroupId>
@@ -11307,9 +11425,11 @@
             <Value>u.</Value>
             <Value>u</Value>
         </ValuesList>
-        <ValuesList id="-555314242" index="2">
+        <ValuesList id="-357306748" index="2">
+            <List>13019000</List>
             <List>13021905</List>
             <List>13021970</List>
+            <List>13022010</List>
             <List>15071010</List>
             <List>15071090</List>
             <List>15079010</List>
@@ -11746,6 +11866,10 @@
             <List>27129091</List>
             <List>27129099</List>
             <List>27150000</List>
+            <List>28444110</List>
+            <List>28444190</List>
+            <List>28459010</List>
+            <List>28459090</List>
             <List>29011000</List>
             <List>29012100</List>
             <List>29012200</List>
@@ -11764,12 +11888,46 @@
             <List>29026000</List>
             <List>29027000</List>
             <List>29029000</List>
+            <List>29036919</List>
             <List>29051100</List>
+            <List>29091100</List>
             <List>29091910</List>
+            <List>29147900</List>
+            <List>29189990</List>
+            <List>29199000</List>
+            <List>29202200</List>
             <List>29211100</List>
+            <List>29232000</List>
+            <List>29242970</List>
+            <List>29309095</List>
             <List>29321900</List>
+            <List>29322090</List>
+            <List>29329900</List>
+            <List>29335995</List>
+            <List>29339980</List>
+            <List>29349990</List>
+            <List>29359090</List>
             <List>29362400</List>
+            <List>29362900</List>
+            <List>29369000</List>
+            <List>29389090</List>
+            <List>29400000</List>
+            <List>29419000</List>
+            <List>30021200</List>
+            <List>30021400</List>
+            <List>30021500</List>
+            <List>30025900</List>
             <List>32019020</List>
+            <List>32030010</List>
+            <List>32041200</List>
+            <List>32041300</List>
+            <List>32041900</List>
+            <List>32049000</List>
+            <List>32073000</List>
+            <List>32089019</List>
+            <List>32099000</List>
+            <List>32129000</List>
+            <List>32151900</List>
             <List>33011290</List>
             <List>33012941</List>
             <List>33012942</List>
@@ -11784,21 +11942,34 @@
             <List>33021090</List>
             <List>33029010</List>
             <List>33029090</List>
+            <List>34023990</List>
             <List>34031100</List>
             <List>34031910</List>
             <List>34031920</List>
             <List>34031980</List>
             <List>34039100</List>
             <List>34039900</List>
+            <List>35029070</List>
+            <List>35040090</List>
+            <List>35079090</List>
+            <List>38019000</List>
+            <List>38089490</List>
             <List>38111110</List>
             <List>38111190</List>
             <List>38111900</List>
             <List>38112100</List>
             <List>38112900</List>
             <List>38119000</List>
+            <List>38140010</List>
             <List>38140090</List>
+            <List>38151200</List>
+            <List>38159090</List>
             <List>38170050</List>
             <List>38170080</List>
+            <List>38210000</List>
+            <List>38221900</List>
+            <List>38229000</List>
+            <List>38231990</List>
             <List>38248400</List>
             <List>38248500</List>
             <List>38248600</List>
@@ -11817,10 +11988,19 @@
             <List>38254900</List>
             <List>38260010</List>
             <List>38260090</List>
+            <List>38279000</List>
+            <List>39059100</List>
+            <List>39059990</List>
+            <List>39069090</List>
+            <List>39122011</List>
+            <List>39139000</List>
+            <List>39140000</List>
             <List>85434000</List>
             <List>85437070</List>
+            <Value>13019000</Value>
             <Value>13021905</Value>
             <Value>13021970</Value>
+            <Value>13022010</Value>
             <Value>15071010</Value>
             <Value>15071090</Value>
             <Value>15079010</Value>
@@ -12257,6 +12437,10 @@
             <Value>27129091</Value>
             <Value>27129099</Value>
             <Value>27150000</Value>
+            <Value>28444110</Value>
+            <Value>28444190</Value>
+            <Value>28459010</Value>
+            <Value>28459090</Value>
             <Value>29011000</Value>
             <Value>29012100</Value>
             <Value>29012200</Value>
@@ -12275,12 +12459,46 @@
             <Value>29026000</Value>
             <Value>29027000</Value>
             <Value>29029000</Value>
+            <Value>29036919</Value>
             <Value>29051100</Value>
+            <Value>29091100</Value>
             <Value>29091910</Value>
+            <Value>29147900</Value>
+            <Value>29189990</Value>
+            <Value>29199000</Value>
+            <Value>29202200</Value>
             <Value>29211100</Value>
+            <Value>29232000</Value>
+            <Value>29242970</Value>
+            <Value>29309095</Value>
             <Value>29321900</Value>
+            <Value>29322090</Value>
+            <Value>29329900</Value>
+            <Value>29335995</Value>
+            <Value>29339980</Value>
+            <Value>29349990</Value>
+            <Value>29359090</Value>
             <Value>29362400</Value>
+            <Value>29362900</Value>
+            <Value>29369000</Value>
+            <Value>29389090</Value>
+            <Value>29400000</Value>
+            <Value>29419000</Value>
+            <Value>30021200</Value>
+            <Value>30021400</Value>
+            <Value>30021500</Value>
+            <Value>30025900</Value>
             <Value>32019020</Value>
+            <Value>32030010</Value>
+            <Value>32041200</Value>
+            <Value>32041300</Value>
+            <Value>32041900</Value>
+            <Value>32049000</Value>
+            <Value>32073000</Value>
+            <Value>32089019</Value>
+            <Value>32099000</Value>
+            <Value>32129000</Value>
+            <Value>32151900</Value>
             <Value>33011290</Value>
             <Value>33012941</Value>
             <Value>33012942</Value>
@@ -12295,21 +12513,34 @@
             <Value>33021090</Value>
             <Value>33029010</Value>
             <Value>33029090</Value>
+            <Value>34023990</Value>
             <Value>34031100</Value>
             <Value>34031910</Value>
             <Value>34031920</Value>
             <Value>34031980</Value>
             <Value>34039100</Value>
             <Value>34039900</Value>
+            <Value>35029070</Value>
+            <Value>35040090</Value>
+            <Value>35079090</Value>
+            <Value>38019000</Value>
+            <Value>38089490</Value>
             <Value>38111110</Value>
             <Value>38111190</Value>
             <Value>38111900</Value>
             <Value>38112100</Value>
             <Value>38112900</Value>
             <Value>38119000</Value>
+            <Value>38140010</Value>
             <Value>38140090</Value>
+            <Value>38151200</Value>
+            <Value>38159090</Value>
             <Value>38170050</Value>
             <Value>38170080</Value>
+            <Value>38210000</Value>
+            <Value>38221900</Value>
+            <Value>38229000</Value>
+            <Value>38231990</Value>
             <Value>38248400</Value>
             <Value>38248500</Value>
             <Value>38248600</Value>
@@ -12328,6 +12559,13 @@
             <Value>38254900</Value>
             <Value>38260010</Value>
             <Value>38260090</Value>
+            <Value>38279000</Value>
+            <Value>39059100</Value>
+            <Value>39059990</Value>
+            <Value>39069090</Value>
+            <Value>39122011</Value>
+            <Value>39139000</Value>
+            <Value>39140000</Value>
             <Value>85434000</Value>
             <Value>85437070</Value>
         </ValuesList>
@@ -12529,7 +12767,9 @@
             <Value>1</Value>
             <Value>2</Value>
         </ValuesList>
-        <ValuesList id="2136771583" index="6">
+        <ValuesList id="1651051221" index="6">
+            <List>Q6=2026.11.01</List>
+            <List>Q5=2026.10.22</List>
             <List>Q4=2026.07.01</List>
             <List>Q3=2026.05.14</List>
             <List>Q2=2026.03.10</List>
@@ -12555,6 +12795,8 @@
             <List>I1=2018.01.01</List>
             <List>H4=2017.09.01</List>
             <List>H3=2017.07.01</List>
+            <Value>Q6</Value>
+            <Value>Q5</Value>
             <Value>Q4</Value>
             <Value>Q3</Value>
             <Value>Q2</Value>
